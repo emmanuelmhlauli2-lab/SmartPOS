@@ -1,0 +1,10 @@
+{
+    "name": "SmartPOS",
+    "short_name": "SmartPOS",
+    "description": "SmartPOS Point of Sale Management System",
+    "start_url": "/index.php",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#f2f4f7",
+    "theme_color": "#17365d"
+}

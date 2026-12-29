@@ -1,0 +1,25 @@
+# Private database configuration
+db_config.php
+.env
+.env.*
+
+# Database backups
+*.sql
+*.sql.gz
+
+# Logs and temporary files
+*.log
+*.tmp
+write_test.txt
+
+# Old project backups
+*backup*.php
+*_before_*.php
+
+# Screenshots and uploaded files
+Project_Screenshots/
+uploads/
+
+# Unnecessary duplicate files
+service-worker - Copy.js
+file_*.png
